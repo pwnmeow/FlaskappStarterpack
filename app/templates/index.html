@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="jumbotron">
+            <h1 class="display-4">Welcome to Flask App</h1>
+            <p class="lead">This is a clean, well-structured Flask application boilerplate following best practices.</p>
+            <hr class="my-4">
+            <p>Get started by exploring the features or check out the API endpoints.</p>
+            <div class="mt-4">
+                <a class="btn btn-primary btn-lg me-3" href="{{ url_for('auth.register') }}" role="button">Get Started</a>
+                <a class="btn btn-outline-secondary btn-lg" href="/api/status" role="button">API Status</a>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Clean Architecture</h5>
+                        <p class="card-text">Organized with blueprints, proper separation of concerns, and modular design.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Best Practices</h5>
+                        <p class="card-text">Configuration management, error handling, logging, and testing setup included.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Ready to Deploy</h5>
+                        <p class="card-text">Production-ready with environment configurations and security considerations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
